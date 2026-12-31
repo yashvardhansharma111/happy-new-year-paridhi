@@ -3,7 +3,7 @@ import song from './assets/music/ed_sheeran_perfect.mp3'
 
 export const herName = 'Paridhi'
 export const herNameHindi = 'परिधि'
-export const yourName = '' // <- apna naam yahan likho, end mein sign ho jayega
+export const Yashvardhan  = '' // <- apna naam yahan likho, end mein sign ho jayega
 export const birthDate = new Date(2004, 8, 16) // month 0 se start hota hai: 8 = September
 export const oldYear = 2026
 export const newYear = 2027
